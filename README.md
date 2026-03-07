@@ -10,22 +10,7 @@ This prototype was built to explore **gameplay feel, frame-rate independent move
 
 # Demo
 
-*(Insert gameplay GIF or video here)*
-
-Example:
-
-```
-/media/kart_demo.gif
-```
-
-Recommended capture clips:
-
-- accelerating from rest
-- braking and reversing
-- steering at speed
-- smooth coasting when input stops
-
----
+*(Coming soon)*
 
 # Core Gameplay Features
 
